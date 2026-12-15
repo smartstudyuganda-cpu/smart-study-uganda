@@ -1,1 +1,1 @@
-# smart-study-uganda
+ smart-study-uganda
